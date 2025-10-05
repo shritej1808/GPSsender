@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:id="@+id/tvLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Waiting for location..."
+        android:textSize="18sp"
+        android:textColor="#2C3E50"
+        android:padding="16dp"
+        android:background="@drawable/card_bg" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔄 Reset Distance"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#3498DB"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
